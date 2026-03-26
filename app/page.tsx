@@ -1,4 +1,4 @@
 
 export default function Home() {
-  return <p>This is the new homepage</p>;
+  return <p className="text-emerald-600">This is the new homepage</p>;
 }
